@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["5B3DQLUVKM.com.tjmoore.carom.putt"],
+        "components": [{ "/": "/putt/*", "comment": "Carom Putt: a friend's score opens the course it was played on" }]
+      }
+    ]
+  }
+}
