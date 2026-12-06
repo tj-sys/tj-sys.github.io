@@ -22,6 +22,17 @@
             "comment": "Carom Balls: a friend's score opens that mode"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "5B3DQLUVKM.com.tjmoore.carom.cue"
+        ],
+        "components": [
+          {
+            "/": "/cue/*",
+            "comment": "Carom Cue: a friend's score opens that mode"
+          }
+        ]
       }
     ]
   }
